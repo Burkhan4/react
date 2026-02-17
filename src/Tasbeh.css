@@ -1,0 +1,32 @@
+.tasbeh {
+    background-color: #fff;
+    padding-top: 50px;
+    margin: auto;
+    text-align: center;
+}
+
+h2 {
+    font-size: 40px;
+    color: rgb(0, 255, 4);
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-size: 20px;
+    color: brown;
+}
+
+.tasbeh > button {
+    width: 80px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: rgb(39, 39, 248);
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    margin-bottom: 40px;
+}
+
+.tasbeh > button:hover {
+    background-color: blue;
+}
